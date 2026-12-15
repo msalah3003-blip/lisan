@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مقارنة امتحانات اللغات + مساعد اختيار + محوّل درجات | لسان</title>
+<meta name="description" content="قارن بين آيلتس وتوفل ودوولينجو وPTE وغيرها: المدة، الدرجة، الصلاحية، الرسوم. وأجب عن ثلاثة أسئلة لتعرف الاختبار المناسب، وحوّل درجاتك بين الاختبارات.">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+
+<link rel="canonical" href="https://lisan-exams.blogspot.com/2026/12/compare.html">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+<div style="background:#0C4F49;color:#F6EBD3;font-size:.82rem;text-align:center;padding:7px 14px">نسخة تفاعلية للقراءة والعرض · النسخة الأساسية: <a href="https://lisan-exams.blogspot.com/2026/12/compare.html" style="color:#F6EBD3;text-decoration:underline">لسان على بلوجر</a></div>
+<a class="skip" href="#main">تجاوز إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+<rect x="1" y="1" width="38" height="38" rx="11" fill="#0C4F49"/>
+<path d="M11 13.5c0-1.4 1.1-2.5 2.5-2.5h13c1.4 0 2.5 1.1 2.5 2.5v13c0 1.4-1.1 2.5-2.5 2.5h-13A2.5 2.5 0 0 1 11 26.5v-13Z" stroke="#F6EBD3" stroke-width="1.6"/>
+<path d="M15 17h10M15 20.5h10M15 24h6" stroke="#F6EBD3" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="28.5" cy="11.5" r="4.2" fill="#B8802A" stroke="#0C4F49" stroke-width="1.6"/>
+</svg><span>لسان<small>مرجع امتحانات اللغات</small></span></a>
+    <button class="icon-btn burger" id="burger" aria-label="القائمة" aria-expanded="false">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="التنقل الرئيسي"><a href="exams.html">الامتحانات</a><a href="compare.html" aria-current="page">المقارنة</a><a href="prices.html">الأسعار والمواعيد</a><a href="prep.html">الاستعداد</a><a href="roadmap.html">من الفكرة للنتيجة</a><a href="directory.html">المصادر</a><a href="faq.html">أسئلة شائعة</a></nav>
+    <div class="head-tools">
+      <button class="icon-btn" id="searchBtn" aria-label="ابحث في الموقع">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="search-panel" id="searchPanel" role="dialog" aria-modal="true" aria-label="بحث">
+  <div class="search-box">
+    <input id="searchInput" type="search" placeholder="ابحث: آيلتس، توفل، رسوم، مواعيد، نماذج…" autocomplete="off">
+    <div class="search-results" id="searchResults"></div>
+    <div class="sr-hint">اكتب حرفين على الأقل · Esc للإغلاق</div>
+  </div>
+</div>
+<main id="main">
+
+<div class="page-hero"><div class="wrap">
+  <div class="crumbs"><a href="index.html">الرئيسية</a><span>/</span><span>المقارنة</span></div>
+  <h1>قارن، ثم اختر</h1>
+  <p class="lede">ثلاث أدوات في صفحة واحدة: جدول مقارنة مباشر، مساعد اختيار بثلاثة أسئلة، ومحوّل درجات استرشادي بين الاختبارات الإنجليزية.</p>
+</div></div>
+
+<section class="section"><div class="wrap">
+  <div class="sec-head"><div><div class="kicker">مقارنة مباشرة</div><h2>اختر حتى ثلاثة امتحانات</h2>
+  <p>الجدول يتحدّث فورًا. المقارنة تقريبية في «المستوى» لأن كل اختبار يقيس بطريقة مختلفة.</p></div></div>
+  <div class="picker" id="comparePicker"><label><input type="checkbox" value="ielts" checked> <span class="lb lb-en">EN</span> آيلتس</label><label><input type="checkbox" value="toefl" checked> <span class="lb lb-en">EN</span> توفل</label><label><input type="checkbox" value="det" checked> <span class="lb lb-en">EN</span> دوولينجو</label><label><input type="checkbox" value="pte"> <span class="lb lb-en">EN</span> بي تي إي</label><label><input type="checkbox" value="cae"> <span class="lb lb-en">EN</span> كامبريدج C1</label><label><input type="checkbox" value="oet"> <span class="lb lb-en">EN</span> أو إي تي</label><label><input type="checkbox" value="toeic"> <span class="lb lb-en">EN</span> تويك</label><label><input type="checkbox" value="delf"> <span class="lb lb-fr">FR</span> ديلف / دالف</label><label><input type="checkbox" value="tcf"> <span class="lb lb-fr">FR</span> تي سي إف</label><label><input type="checkbox" value="goethe"> <span class="lb lb-de">DE</span> غوته</label><label><input type="checkbox" value="testdaf"> <span class="lb lb-de">DE</span> تيست داف</label><label><input type="checkbox" value="dele"> <span class="lb lb-es">ES</span> ديلي</label><label><input type="checkbox" value="siele"> <span class="lb lb-es">ES</span> سيلي</label><label><input type="checkbox" value="cils"> <span class="lb lb-it">IT</span> تشيلس</label><label><input type="checkbox" value="jlpt"> <span class="lb lb-ja">JA</span> جي إل بي تي</label><label><input type="checkbox" value="hsk"> <span class="lb lb-zh">ZH</span> إتش إس كي</label><label><input type="checkbox" value="topik"> <span class="lb lb-ko">KO</span> توبيك</label></div>
+  <div class="table-wrap"><table class="compare-table" id="compareTable">
+    <thead><tr><th>البند</th><th data-slug="ielts"></th><th data-slug="toefl"></th><th data-slug="det"></th></tr></thead><tbody><tr><td>اللغة</td><td data-slug='ielts'></td><td data-slug='toefl'></td><td data-slug='det'></td></tr><tr><td>الجهة المنظمة</td><td data-slug='ielts'></td><td data-slug='toefl'></td><td data-slug='det'></td></tr><tr><td>صيغة الأداء</td><td data-slug='ielts'></td><td data-slug='toefl'></td><td data-slug='det'></td></tr><tr><td>المدة</td><td data-slug='ielts'></td><td data-slug='toefl'></td><td data-slug='det'></td></tr><tr><td>مقياس الدرجة</td><td data-slug='ielts'></td><td data-slug='toefl'></td><td data-slug='det'></td></tr><tr><td>صلاحية النتيجة</td><td data-slug='ielts'></td><td data-slug='toefl'></td><td data-slug='det'></td></tr><tr><td>ظهور النتيجة</td><td data-slug='ielts'></td><td data-slug='toefl'></td><td data-slug='det'></td></tr><tr><td>الرسوم (مصر)</td><td data-slug='ielts'></td><td data-slug='toefl'></td><td data-slug='det'></td></tr><tr><td>الأغراض</td><td data-slug='ielts'></td><td data-slug='toefl'></td><td data-slug='det'></td></tr><tr><td>المستوى التقريبي</td><td data-slug='ielts'></td><td data-slug='toefl'></td><td data-slug='det'></td></tr><tr><td>ملاحظة</td><td data-slug='ielts'></td><td data-slug='toefl'></td><td data-slug='det'></td></tr></tbody>
+  </table></div>
+  <p class="table-note">الأسعار والمواعيد قابلة للتغيير؛ راجع صفحة الامتحان للتفصيل والمصدر.</p>
+</div></section>
+
+<section class="section tint"><div class="wrap">
+  <div class="sec-head"><div><div class="kicker">أداة</div><h2>أي امتحان يناسبني؟</h2>
+  <p>ثلاثة أسئلة، وإجابة واحدة واضحة مع سبب. الأداة استرشادية ولا تستبدل التحقق من متطلبات الجهة.</p></div></div>
+  
+<div class="wizard" id="wizard">
+  <div class="q" data-q="goal"><p>1. ما هدفك الأساسي؟</p><div class="opts">
+    <button class="opt" data-v="study">دراسة جامعية</button>
+    <button class="opt" data-v="work">عمل أو ترقية</button>
+    <button class="opt" data-v="migrate">هجرة أو إقامة</button>
+    <button class="opt" data-v="health">تسجيل مهني صحي</button>
+    <button class="opt" data-v="level">معرفة مستواي فقط</button>
+  </div></div>
+  <div class="q" data-q="dest"><p>2. إلى أي بلد أو نظام تتجه؟</p><div class="opts">
+    <button class="opt" data-v="uk">بريطانيا</button>
+    <button class="opt" data-v="us">الولايات المتحدة</button>
+    <button class="opt" data-v="au">أستراليا / نيوزيلندا</button>
+    <button class="opt" data-v="ca">كندا</button>
+    <button class="opt" data-v="eu">أوروبا (غير بريطانيا)</button>
+    <button class="opt" data-v="any">غير محدد</button>
+  </div></div>
+  <div class="q" data-q="time"><p>3. كم وقتًا لديك قبل الموعد النهائي؟</p><div class="opts">
+    <button class="opt" data-v="fast">أقل من شهر</button>
+    <button class="opt" data-v="mid">1–3 أشهر</button>
+    <button class="opt" data-v="long">أكثر من 3 أشهر</button>
+  </div></div>
+  <div class="wizard-result" id="wizardResult"><p class="muted">اختر إجابة في كل سؤال لعرض الترشيحات.</p></div>
+</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="sec-head"><div><div class="kicker">أداة</div><h2>محوّل الدرجات</h2>
+  <p>التحويل بين الاختبارات الأربعة الإنجليزية استرشادي. الجامعات والجهات لا تقبل «المكافئ» — تقبل درجة الاختبار الذي تعتمده فقط.</p></div></div>
+  
+<div class="conv" id="converter">
+  <div class="fld"><label for="convIelts">آيلتس (0–9)</label><select id="convIelts"></select></div>
+  <div class="fld"><label for="convToefl">توفل (0–120 قديم)</label><input id="convToefl" type="number" min="0" max="120" step="1" placeholder="مثال: 90"></div>
+  <div class="fld"><label for="convDet">دوولينجو (10–160)</label><input id="convDet" type="number" min="10" max="160" step="5" placeholder="مثال: 115"></div>
+  <div class="fld"><label for="convPte">PTE (10–90)</label><input id="convPte" type="number" min="10" max="90" step="1" placeholder="مثال: 65"></div>
+</div>
+<div class="conv-out" id="convOut">اختر درجة آيلتس أو اكتب أي درجة أخرى لرؤية المقابل التقريبي.</div>
+  <div class="note warn" style="margin-top:20px"><b>حدود التحويل:</b> الجداول مبنية على دراسات تقارب رسمية (ETS، Duolingo، Pearson) وتُظهر نطاقات لا أرقامًا دقيقة. لا تستخدمها لإثبات مستوى لجهة؛ استخدمها لتقدير موقعك وخطة استعدادك فقط.</div>
+</div></section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:12px"><svg class="mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+<rect x="1" y="1" width="38" height="38" rx="11" fill="#0C4F49"/>
+<path d="M11 13.5c0-1.4 1.1-2.5 2.5-2.5h13c1.4 0 2.5 1.1 2.5 2.5v13c0 1.4-1.1 2.5-2.5 2.5h-13A2.5 2.5 0 0 1 11 26.5v-13Z" stroke="#F6EBD3" stroke-width="1.6"/>
+<path d="M15 17h10M15 20.5h10M15 24h6" stroke="#F6EBD3" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="28.5" cy="11.5" r="4.2" fill="#B8802A" stroke="#0C4F49" stroke-width="1.6"/>
+</svg><span>لسان<small>مرجع امتحانات اللغات</small></span></a>
+        <p style="max-width:38ch;margin-top:12px">مرجع عربي مستقل لامتحانات اللغات الدولية: الشكل، الدرجات، الرسوم، المواعيد، التحضير، وكل ما بين الفكرة والنتيجة.</p>
+      </div>
+      <div><h4>الامتحانات</h4><ul>
+        <li><a href="exams.html">كل الامتحانات</a></li>
+        <li><a href="ielts.html">آيلتس</a></li>
+        <li><a href="toefl.html">توفل</a></li>
+        <li><a href="delf.html">ديلف / دالف</a></li>
+        <li><a href="goethe.html">غوته</a></li>
+      </ul></div>
+      <div><h4>الأدوات</h4><ul>
+        <li><a href="compare.html">مقارنة الامتحانات</a></li>
+        <li><a href="compare.html#wizard">أي امتحان يناسبني؟</a></li>
+        <li><a href="compare.html#converter">محوّل الدرجات</a></li>
+        <li><a href="prices.html">جدول الرسوم</a></li>
+      </ul></div>
+      <div><h4>عن الموقع</h4><ul>
+        <li><a href="about.html">المنهجية</a></li>
+        <li><a href="about.html#sources">المصادر</a></li>
+        <li><a href="roadmap.html">خطة من الفكرة للنتيجة</a></li>
+        <li><a href="faq.html">أسئلة شائعة</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-note">
+      <span>آخر تحديث للمحتوى: 15 ديسمبر 2026 · الأسعار والمواعيد تتغير — راجع الصفحة الرسمية قبل الدفع.</span>
+      <span>هذا الموقع مرجع مستقل وغير تابع لأي جهة اختبار.</span>
+    </div>
+  </div>
+</footer>
+<script src="search-index.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>
