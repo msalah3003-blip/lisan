@@ -1,0 +1,51 @@
+name: fix root-relative links
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: prefix root-relative links and unwrap dead anchors
+        run: |
+          python3 - <<'PY'
+          import re, pathlib
+          REPO = 'lisan'
+          files = {p.name for p in pathlib.Path('.').glob('*.html')}
+          changed = []
+          for p in sorted(pathlib.Path('.').glob('*.html')):
+              s = p.read_text(encoding='utf-8')
+              o = s
+              s = re.sub(r'<a href="/archive\.html">(.*?)</a>', r'\1', s, flags=re.S)
+              def fix(m):
+                  t = m.group(1)
+                  if not t.startswith('/') or t.startswith('//'):
+                      return m.group(0)
+                  rest = t[1:]
+                  if rest.startswith(REPO + '/'):
+                      return m.group(0)
+                  m2 = re.match(r'^2026/12/([^/]+)$', rest)
+                  if m2 and m2.group(1) in files:
+                      return 'href="/%s/%s"' % (REPO, m2.group(1))
+                  if rest in files:
+                      return 'href="/%s/%s"' % (REPO, rest)
+                  return m.group(0)
+              s = re.sub(r'href="(/[^"]*)"', fix, s)
+              if s != o:
+                  p.write_text(s, encoding='utf-8')
+                  changed.append(p.name)
+          print('changed', len(changed), changed)
+          PY
+      - name: commit and push with a checked status
+        run: |
+          git config user.name "msalah3003-blip"
+          git config user.email "msalah3003-blip@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to fix"; exit 0; fi
+          git commit -m "links: root-relative links get the section prefix, dead archive anchors lose the link" -m "The section is served by this repo, so a root-relative href pointed at the user site root and 404ed." -m "Agent: agent-01MAVAQEGFY027E91946DHW2GY"
+          ok=0
+          for i in 1 2 3 4; do git pull --rebase --autostash -q origin main || true; if git push origin HEAD:main; then ok=1; break; fi; sleep 6; done
+          if [ "$ok" != 1 ]; then echo "PUSH FAILED after 4 attempts"; exit 1; fi
+          echo "pushed $(git rev-parse HEAD)"
